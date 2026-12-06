@@ -1,0 +1,18 @@
+{
+  "name": "snipscale-server",
+  "version": "1.0.0",
+  "description": "SnipScale high-scale URL Shortener backend (Node.js, Express, MongoDB, Redis)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "mongoose": "^8.9.5"
+  }
+}
